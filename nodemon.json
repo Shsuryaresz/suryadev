@@ -1,0 +1,3 @@
+{
+  "ignore": ["suryadev", "node_modules", "database", "logs"]
+}
